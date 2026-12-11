@@ -4,8 +4,8 @@
 
 <p align="center">
   <a href="https://yilkal-portfolio.vercel.app/">🌐 Portfolio</a> •
-  <a href="mailto:Yilkalbewketu8@gmail.com">📧 Email</a> •
-  <a href="https://linkedin.com">💼 LinkedIn</a>
+  <a href="mailto:Yilkalbewuketu@gmail.com">📧 Email</a> •
+  <a href="https://www.linkedin.com/in/yilkal-bewuketu-takele-9733b6431">💼 LinkedIn</a>
 </p>
 
 ---
