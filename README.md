@@ -59,7 +59,7 @@ Modern full-stack web application with authentication & role-based access.
 Interactive dashboard with analytics and API integration.  
 **Tech:** React, Node.js, Express  
 🔗 Live Demo: https://your-live-link.com  
-🔗 Repository: https://github.com/yourusername/project](https://github.com/yiluuuuu/mova.git
+🔗 Repository: https://github.com/yiluuuuu/mova.git
 
 ---
 
@@ -76,6 +76,7 @@ Interactive dashboard with analytics and API integration.
 ---
 
 ## 🧠 What I’m Currently Learning
+- AI Engineering
 - Advanced system design
 - Scalable backend architecture
 - Clean code & software engineering principles
